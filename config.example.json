@@ -1,0 +1,14 @@
+{
+  "archive_root": "D:\\Reading\\Library",
+  "books_source": "D:\\Reading\\Syncthing\\Books",
+  "calibre_source": "D:\\Reading\\Calibre Library",
+  "expected_host": "",
+  "note_inboxes": {
+    "Phone": "D:\\Reading\\Syncthing\\Phone\\docsettings",
+    "Kindle": "D:\\Reading\\Syncthing\\Kindle\\docsettings"
+  },
+  "stats_devices": {
+    "phone": "手机",
+    "kindle": "Kindle"
+  }
+}
